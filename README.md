@@ -69,3 +69,4 @@ npm test
 ## Before Production Use
 
 This is a practical local starter app, not an audited accounting or compliance product. Before using it as a multi-user production POS, add staff login/PIN permissions, database backups, invoice/GST configuration reviewed by your accountant, HTTPS, and a payment gateway webhook for confirmed online payments.
+# shop
